@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-01T18:01:18 QYZT" name="Surefire suite" finished-at="2026-02-01T18:03:34 QYZT" duration-ms="135377">
+    <groups>
+    </groups>
+    <test started-at="2026-02-01T18:01:18 QYZT" name="Surefire test" finished-at="2026-02-01T18:03:34 QYZT" duration-ms="135377">
+      <class name="com.testing.tests.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.testing.tests.LoginTest@5dd6264]" started-at="2026-02-01T18:02:40 QYZT" name="setup" finished-at="2026-02-01T18:02:41 QYZT" duration-ms="1005" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="runDataDrivenTests()[pri:0, instance:com.testing.tests.LoginTest@5dd6264]" started-at="2026-02-01T18:02:41 QYZT" name="runDataDrivenTests" finished-at="2026-02-01T18:03:33 QYZT" duration-ms="52096" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runDataDrivenTests -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.testing.tests.LoginTest@5dd6264]" started-at="2026-02-01T18:03:33 QYZT" name="tearDown" finished-at="2026-02-01T18:03:34 QYZT" duration-ms="284" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.testing.tests.LoginTest -->
+      <class name="com.testing.tests.BrowserStackTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.testing.tests.BrowserStackTest@419c5f1a]" started-at="2026-02-01T18:01:18 QYZT" name="setup" finished-at="2026-02-01T18:01:18 QYZT" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testOnChrome()[pri:0, instance:com.testing.tests.BrowserStackTest@419c5f1a]" started-at="2026-02-01T18:01:18 QYZT" name="testOnChrome" finished-at="2026-02-01T18:01:52 QYZT" duration-ms="33899" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testOnChrome -->
+        <test-method signature="testOnFirefox()[pri:0, instance:com.testing.tests.BrowserStackTest@419c5f1a]" started-at="2026-02-01T18:01:52 QYZT" name="testOnFirefox" finished-at="2026-02-01T18:02:40 QYZT" duration-ms="48053" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testOnFirefox -->
+      </class> <!-- com.testing.tests.BrowserStackTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
